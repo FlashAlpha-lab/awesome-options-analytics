@@ -226,6 +226,7 @@ Multi-leg structure analytics evaluate arbitrary combinations of option legs —
 
 - [FlashAlpha Structures P&L](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - At-expiry P&L engine for arbitrary multi-leg option structures: submit legs and get the payoff curve across an underlying range, plus breakevens, max profit, and max loss. Pure-math, no market data required. REST API (POST) and SDKs in five languages plus an MCP server.
 - [FlashAlpha Structures Greeks](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - Aggregate position greeks for a multi-leg structure: net delta, gamma, theta, vega (and higher-order greeks) summed across legs given spot, expiries, implied vols, rate, and dividend yield. Pure-math Black-Scholes engine. REST API (POST) and SDKs in five languages.
+- [Sidechair Options Profit Calculator](https://sidechair.trading/tools/options-profit-calculator?ref=gh-options-analytics) - Free browser calculator for profit and loss at expiry across a range of underlying prices. No signup.
 
 ---
 
@@ -266,6 +267,7 @@ The Kelly Criterion provides a mathematically optimal fraction of capital to all
 - [flashalpha-examples](https://github.com/FlashAlpha-lab/flashalpha-examples) - Includes a Kelly Criterion position sizing notebook (`06_kelly_sizing.py`) that integrates greeks and IV data from the FlashAlpha API to compute optimal sizing fractions.
 - [FlashAlpha `fa.kelly()`](https://flashalpha.com) - API endpoint for Kelly-optimal position sizing given options greeks, implied volatility, and a realized volatility estimate.
 - [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) - Portfolio optimization library covering Kelly and entropy-based risk measures applicable to options portfolios.
+- [Sidechair Position Size Calculator](https://sidechair.trading/tools/position-size-calculator?ref=gh-options-analytics) - Free browser calculator that turns account size, risk percent and stop distance into a position size. No signup.
 
 ---
 
