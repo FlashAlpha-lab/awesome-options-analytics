@@ -132,6 +132,7 @@ Gamma Exposure (GEX) measures the aggregate gamma held by market makers on a giv
 - [TradingView GEX by FlashAlpha](https://github.com/FlashAlpha-lab/tradingview-gex-flashalpha) - Open-source JavaScript chart that draws GEX on TradingView Lightweight Charts: call wall, put wall, gamma flip, max pain, 0DTE magnet, net GEX, a strike heatmap and a GEX profile, embeddable on any website with one script tag.
 - [GammaPlot](https://gammaplot.com/) - Hosted GEX chart for SPY, QQQ and SPX that draws the call wall, put wall and gamma flip on candlesticks, with a strike heatmap, GEX profile and 0DTE view. A 15-minute-delayed chart and per-ticker level pages are free without an account.
 - [OpenBB](https://openbb.co) - Open-source investment research platform with options flow and GEX visualization capabilities via community extensions.
+- [Analogues](https://analogues.com/stocks/spy/) - Free delayed end-of-day SPY and SPX dealer gamma charts, gamma flip, call/put walls, max pain pages (10 tickers), and a standalone browser [GEX calculator](https://analogues.com/tools/gamma-exposure-calculator/) with no login required. Research and education only.
 
 ## Dealer Positioning and Market Microstructure
 
