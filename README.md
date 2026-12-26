@@ -357,6 +357,7 @@ Options screeners filter and rank contracts or underlyings by metrics like impli
 - [CBOE DataShop](https://datashop.cboe.com) - Official exchange data including historical options trades, quotes, and settlement data.
 - [Refinitiv (LSEG)](https://www.lseg.com/en/data-analytics) - Institutional market data terminal and API with comprehensive options data.
 - [Bloomberg](https://www.bloomberg.com/professional/solution/data-and-content/) - Industry-standard terminal with full options chains, vol surfaces, and derivatives analytics.
+- [HistoricalData.net](https://historicaldata.net/options.html) - Downloadable US end-of-day option chains with bid, ask, Greeks, midpoint IV and fitted IV. Paid archives with free CSV samples.
 - [Intrinio](https://intrinio.com) - Options data API with end-of-day and real-time tiers.
 - [Polygon.io](https://polygon.io/docs/options) - Real-time and historical US equity options data via REST and WebSocket API.
 - [Thetadata](https://thetadata.net) - Historical options data provider focused on tick-level and end-of-day data for systematic traders.
