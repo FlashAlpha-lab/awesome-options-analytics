@@ -321,6 +321,7 @@ Options screeners filter and rank contracts or underlyings by metrics like impli
 - [QuantLib Notebooks](https://github.com/lballabio/QuantLib-SWIG/tree/master/Python/examples) - Official example notebooks for QuantLib Python bindings.
 - [Financial Models with Numerical Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods) - Jupyter notebook collection covering Black-Scholes, Heston, stochastic volatility, and vol surface modeling.
 - [Cornell Financial Engineering Lecture Notes](https://people.orie.cornell.edu/mru8/orie5251/) - Graduate-level options pricing and derivatives course materials.
+- [Bull Call Spreads: From Price Target to Exit](https://sidechair.io/courses/bull-call-spreads/) - Free nine-lesson course on deciding if the spread fits a forecast and risk budget, sizing a paper trade and planning the exit.
 
 ### Papers
 
