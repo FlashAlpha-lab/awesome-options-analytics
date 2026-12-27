@@ -225,7 +225,7 @@ Multi-leg structure analytics evaluate arbitrary combinations of option legs —
 ### Tools
 
 - [FlashAlpha Structures P&L](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - At-expiry P&L engine for arbitrary multi-leg option structures: submit legs and get the payoff curve across an underlying range, plus breakevens, max profit, and max loss. Pure-math, no market data required. REST API (POST) and SDKs in five languages plus an MCP server.
-- [FlashAlpha Structures Greeks](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - Aggregate position greeks for a multi-leg structure: net delta, gamma, theta, vega (and higher-order greeks) summed across legs given spot, expiries, implied vols, rate, and dividend yield. Pure-math Black-Scholes engine. REST API (POST) and SDKs in five languages.
+- [FlashAlpha Structures Greeks](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - Aggregate position greeks for a multi-leg structure: net delta, gamma, theta, vega (and higher-order greeks) summed across legs given spot, expiries, implied vols, rate, and dividend yield. Pure-math Black-Scholes engine. REST API (POST) and SDKs in five languages. - [The Tape Whisperer Tools](https://tape-whisperer-tools.pages.dev/) - Free browser-based options math calculators covering credit spreads and 21 other strategies, Probability of Profit, IV Rank, expected move, earnings IV crush, rolls, and pin risk, plus a backtest grader. No sign-up and no broker link; calculations stay in the browser.
 
 ---
 
