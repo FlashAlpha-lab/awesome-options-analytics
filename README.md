@@ -226,6 +226,7 @@ Multi-leg structure analytics evaluate arbitrary combinations of option legs —
 
 - [FlashAlpha Structures P&L](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - At-expiry P&L engine for arbitrary multi-leg option structures: submit legs and get the payoff curve across an underlying range, plus breakevens, max profit, and max loss. Pure-math, no market data required. REST API (POST) and SDKs in five languages plus an MCP server.
 - [FlashAlpha Structures Greeks](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-awesome-list) - Aggregate position greeks for a multi-leg structure: net delta, gamma, theta, vega (and higher-order greeks) summed across legs given spot, expiries, implied vols, rate, and dividend yield. Pure-math Black-Scholes engine. REST API (POST) and SDKs in five languages.
+- [The Tape Whisperer Tools — Options Math Reference](https://github.com/tapewhisperertools/options-math-reference) - Open-source reference for options math with worked examples, linked to free browser-based calculators for spreads, condors, butterflies, and single-option payoffs at [The Tape Whisperer Tools](https://tape-whisperer-tools.pages.dev/).
 
 ---
 
